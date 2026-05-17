@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lato:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #C0392B;
+  --color-secondary: #5D4037;
+  --color-accent-gold: #F4A825;
+  --color-accent-green: #2E7D32;
+  --color-bg-cream: #FDF6EC;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Lato", sans-serif;
+  --font-cursive: "Dancing Script", cursive;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-cream);
+  color: var(--color-secondary);
+  scroll-behavior: smooth;
+}
